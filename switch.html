@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo SWITCH</title>
+</head>
+<body>
+    <p id="resultado"></p>
+    <script>
+        let dia = 3;
+        let mensaje = "";
+        switch (dia) {
+            case 1: mensaje = "Lunes"; break;
+            case 2: mensaje = "Martes"; break;
+            case 3: mensaje = "Miércoles"; break;
+            case 4: mensaje = "Jueves"; break;
+            case 5: mensaje = "Viernes"; break;
+            default: mensaje = "Fin de semana";
+        }
+        document.getElementById("resultado").innerHTML = mensaje;
+    </script>
+</body>
+</html>

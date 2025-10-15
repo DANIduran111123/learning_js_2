@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bucle DO WHILE</title>
+</head>
+<body>
+    <div id="salida"></div>
+    <script>
+        let numero = 1;
+        let texto = "";
+        do {
+            texto += "Contador con do-while: " + numero + "<br>";
+            numero++;
+        } while (numero <= 3);
+        document.getElementById("salida").innerHTML = texto;
+    </script>
+</body>
+</html>
